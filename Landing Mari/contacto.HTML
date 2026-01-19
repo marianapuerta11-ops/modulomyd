@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Módulo MYD</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contacto">
+
+    <div class="container">
+        <nav class="nav">
+            <div class="brand">MÓDULO <span class="gradient-text">MYD</span></div>
+            <div style="display:flex; gap:20px;">
+                <a href="index.html" style="color:white; text-decoration:none;">Inicio</a>
+                <a href="servicios.html" style="color:white; text-decoration:none;">Servicios</a>
+            </div>
+        </nav>
+    </div>
+
+    <header class="section" style="padding-bottom: 20px; text-align: center;">
+        <div class="container">
+            <div style="font-size: 3rem; margin-bottom: 10px;">💬</div>
+            <h1 style="margin-bottom: 15px;">
+                Cuéntanos tu proceso. <br>
+                <span class="gradient-text">Nosotros lo volvemos sistema.</span>
+            </h1>
+            <p style="max-width: 600px; margin: 0 auto;">
+                Dinos qué te duele hoy. Te respondemos con una propuesta técnica y un alcance realista.
+            </p>
+        </div>
+    </header>
+
+    <section class="section" style="padding-top: 20px;">
+        <div class="container">
+            <div class="grid-2" style="align-items: start;">
+                
+                <div class="card" style="border-color: var(--neon-blue);">
+                    <h3 style="margin-bottom: 20px; border-bottom: 1px solid var(--border-light); padding-bottom: 15px;">
+                        Diagnóstico Inicial
+                    </h3>
+                    
+                    <form name="diagnostico" method="POST" data-netlify="true" action="/success.html">
+                        <input type="hidden" name="form-name" value="diagnostico" />
+                        
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                            <div>
+                                <label style="display: block; margin-bottom: 8px; font-size: 0.9rem; color: var(--neon-blue);">Nombre</label>
+                                <input type="text" name="nombre" placeholder="Ej. Mariana" required>
+                            </div>
+                            <div>
+                                <label style="display: block; margin-bottom: 8px; font-size: 0.9rem; color: var(--neon-blue);">Empresa</label>
+                                <input type="text" name="empresa" placeholder="Tu Empresa SAS" required>
+                            </div>
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                            <div>
+                                <label style="display: block; margin-bottom: 8px; font-size: 0.9rem; color: var(--neon-blue);">Correo</label>
+                                <input type="email" name="email" placeholder="nombre@empresa.com" required>
+                            </div>
+                            <div>
+                                <label style="display: block; margin-bottom: 8px; font-size: 0.9rem; color: var(--neon-blue);">Celular</label>
+                                <input type="tel" name="celular" placeholder="+57 300..." required>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label style="display: block; margin-bottom: 8px; font-size: 0.9rem; color: var(--neon-blue);">¿Qué necesitas?</label>
+                            <select name="tipo" required>
+                                <option value="" disabled selected>Selecciona una opción</option>
+                                <option>Automatización de proceso</option>
+                                <option>Formulario inteligente</option>
+                                <option>Dashboard / Panel de control</option>
+                                <option>Plataforma web</option>
+                                <option>No estoy seguro (necesito diagnóstico)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label style="display: block; margin-bottom: 8px; font-size: 0.9rem; color: var(--neon-blue);">Describe el problema</label>
+                            <textarea name="problema" rows="4" placeholder="Ej: Recibimos solicitudes por WhatsApp y se pierden..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; margin-top: 10px;">
+                            Enviar Diagnóstico
+                        </button>
+                    </form>
+                </div>
+
+                <div>
+                    <div class="card" style="margin-bottom: 30px; border-color: var(--neon-purple);">
+                        <h3 style="color: var(--neon-purple);">Qué pasa después</h3>
+                        <ul class="check-list">
+                            <li>Analizamos tu dolor operativo.</li>
+                            <li>Te proponemos una solución (MVP o completa).</li>
+                            <li>Definimos tiempos y costos claros.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card" style="border-color: var(--neon-pink);">
+                        <h3 style="color: var(--neon-pink);">Tecnologías</h3>
+                        <p style="font-size: 0.9rem;">No usamos "cajas negras". Usamos estándares modernos:</p>
+                        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                            <span style="border:1px solid var(--border-light); padding:5px 10px; border-radius:4px; font-size:0.8rem;">Python</span>
+                            <span style="border:1px solid var(--border-light); padding:5px 10px; border-radius:4px; font-size:0.8rem;">JavaScript</span>
+                            <span style="border:1px solid var(--border-light); padding:5px 10px; border-radius:4px; font-size:0.8rem;">Netlify</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="section" style="padding: 30px 0; border-top: 1px solid var(--border-light); text-align: center; margin-top: 20px;">
+        <div class="container">
+            <p style="font-size: 0.9rem; margin:0;">© <span id="year"></span> Módulo MYD.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

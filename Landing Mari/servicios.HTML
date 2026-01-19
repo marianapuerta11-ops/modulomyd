@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | Módulo MYD</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="servicios">
+
+    <div class="container">
+        <nav class="nav">
+            <div class="brand">MÓDULO <span class="highlight">MYD</span></div>
+            <div style="display:flex; gap:20px;">
+                <a href="index.html" style="color:var(--text-muted); text-decoration:none; font-size:0.9rem;">Inicio</a>
+                <a href="contacto.html" class="btn btn-primary">Cotizar</a>
+            </div>
+        </nav>
+    </div>
+
+    <header class="section" style="text-align: center; padding-bottom: 30px;">
+        <div class="container">
+            <h1>Nuestros Servicios</h1>
+            <p style="max-width: 600px; margin: 0 auto;">
+                Tecnología explicada en español. Soluciones diseñadas para resolver problemas de negocio, no para presumir código.
+            </p>
+        </div>
+    </header>
+
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="grid-3">
+
+                <article class="card hover-blue">
+                    <div style="font-size: 1.8rem; margin-bottom: 10px; color: var(--accent-blue);">⚡</div>
+                    <h3>Desarrollo Web</h3>
+                    <p>Plataformas que reciben información, la procesan y generan acciones. Ideal para herramientas de proveedores.</p>
+                    <div class="card-footer">
+                        <a href="contacto.html" class="btn-text">Lo necesito &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card hover-purple">
+                    <div style="font-size: 1.8rem; margin-bottom: 10px; color: var(--accent-purple);">🤖</div>
+                    <h3>Automatización</h3>
+                    <p>Si repites la misma tarea en Excel todos los días, la automatizamos con Python para reducir errores.</p>
+                    <div class="card-footer">
+                        <a href="contacto.html" class="btn-text" style="color:var(--accent-purple)">Automatizar &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card hover-pink">
+                    <div style="font-size: 1.8rem; margin-bottom: 10px; color: var(--accent-pink);">📝</div>
+                    <h3>Formularios</h3>
+                    <p>Sistemas que validan datos en tiempo real, asignan códigos (ej. CASO-001) y estructuran la información.</p>
+                    <div class="card-footer">
+                        <a href="contacto.html" class="btn-text" style="color:var(--accent-pink)">Ver demo &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card hover-blue">
+                    <div style="font-size: 1.8rem; margin-bottom: 10px; color: var(--accent-blue);">📊</div>
+                    <h3>Dashboards</h3>
+                    <p>Paneles de control visuales. Deja de adivinar y empieza a tomar decisiones con métricas claras.</p>
+                    <div class="card-footer">
+                        <a href="contacto.html" class="btn-text">Visualizar datos &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card hover-pink">
+                    <div style="font-size: 1.8rem; margin-bottom: 10px; color: var(--accent-pink);">🚀</div>
+                    <h3>Prototipos / MVP</h3>
+                    <p>Versiones funcionales rápidas para validar ideas de negocio antes de invertir grandes presupuestos.</p>
+                    <div class="card-footer">
+                        <a href="contacto.html" class="btn-text" style="color:var(--accent-pink)">Validar idea &rarr;</a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="section" style="padding: 30px 0; border-top: 1px solid var(--border-light); text-align: center;">
+        <div class="container">
+            <p style="font-size: 0.85rem; margin:0;">© <span id="year"></span> Módulo MYD.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

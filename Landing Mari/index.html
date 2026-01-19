@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Módulo MYD | Soluciones Digitales</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+
+    <div class="container">
+        <nav class="nav">
+            <div class="brand">MÓDULO <span class="gradient-text">MYD</span></div>
+            <div style="display:flex; gap:20px;">
+                <a href="servicios.html" style="color:white; text-decoration:none;">Servicios</a>
+                <a href="contacto.html" class="btn btn-primary" style="padding: 8px 16px;">Diagnóstico</a>
+            </div>
+        </nav>
+    </div>
+
+    <header class="section">
+        <div class="container">
+            <div class="grid-2">
+                <div>
+                    <span style="border: 1px solid var(--neon-blue); color: var(--neon-blue); padding: 5px 12px; border-radius: 20px; font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase;">
+                        Tecnología con Lógica
+                    </span>
+                    <h1 style="font-size: clamp(2.5rem, 5vw, 4rem); margin-top: 25px;">
+                        Soluciones digitales a la <br>
+                        <span class="gradient-text">medida de tu negocio</span>
+                    </h1>
+                    <p style="font-size: 1.1rem; margin-bottom: 30px;">
+                        Automatizamos procesos, creamos plataformas web y desarrollamos sistemas personalizados. Si Excel ya no alcanza, nosotros somos el siguiente paso.
+                    </p>
+                    <div style="display: flex; gap: 15px;">
+                        <a href="contacto.html" class="btn btn-primary">Hablar con expertos</a>
+                        <a href="servicios.html" class="btn btn-outline">Ver Servicios</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <img src="hero.png" alt="Futurismo Tecnológico" class="img-glow-purple">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="section" style="background: rgba(255,255,255,0.02);">
+        <div class="container">
+            <div class="grid-2">
+                
+                <div>
+                    <img src="dashboard.png" alt="Dashboard de control" class="img-glow-blue">
+                </div>
+
+                <div>
+                    <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Del caos al sistema</h2>
+                    <p style="margin-bottom: 20px;">
+                        Trabajamos con empresas que necesitan algo más que una "página bonita". Diseñamos herramientas que piensan como tu negocio.
+                    </p>
+                    <ul class="check-list">
+                        <li><strong>Automatización:</strong> Tareas repetitivas que se hacen solas.</li>
+                        <li><strong>Centralización:</strong> Adiós a tener info regada en 10 Excels.</li>
+                        <li><strong>Control:</strong> Dashboards para decidir con datos reales.</li>
+                    </ul>
+                    <div style="margin-top: 30px;">
+                        <a href="servicios.html" class="btn btn-outline" style="border-color: var(--neon-blue); color: var(--neon-blue);">Ver cómo lo hacemos &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <h2>Nuestras Especialidades</h2>
+                <p>Todo diseñado a la medida. Sin plantillas recicladas.</p>
+            </div>
+            
+            <div class="grid-3">
+                <div class="card" onclick="window.location.href='servicios.html'" style="cursor: pointer;">
+                    <div style="font-size: 2.5rem; margin-bottom: 15px;">⚡</div>
+                    <h3>Desarrollo Web</h3>
+                    <p>Plataformas que reciben info y procesan datos. Portales internos y herramientas para clientes.</p>
+                </div>
+                
+                <div class="card" style="border-color: var(--neon-purple); cursor: pointer;" onclick="window.location.href='servicios.html'">
+                    <div style="font-size: 2.5rem; margin-bottom: 15px;">🤖</div>
+                    <h3>Automatización</h3>
+                    <p>Python y APIs para conectar tus sistemas y eliminar el trabajo manual repetitivo.</p>
+                </div>
+                
+                <div class="card" style="border-color: var(--neon-pink); cursor: pointer;" onclick="window.location.href='servicios.html'">
+                    <div style="font-size: 2.5rem; margin-bottom: 15px;">📊</div>
+                    <h3>Dashboards</h3>
+                    <p>Visualización de datos clara. Métricas en tiempo real para gerencia y operaciones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="padding-top: 20px;">
+        <div class="container">
+            <div class="card" style="text-align: center; background: linear-gradient(135deg, rgba(0, 243, 255, 0.1), transparent); border: 1px solid var(--neon-blue);">
+                <h2 style="margin-bottom: 15px;">¿Listo para poner orden?</h2>
+                <p style="max-width: 600px; margin: 0 auto 30px;">
+                    Cuéntanos qué proceso te está quitando el sueño. Nosotros diseñamos la solución.
+                </p>
+                <a href="contacto.html" class="btn btn-primary">Iniciar Diagnóstico</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="section" style="padding: 30px 0; border-top: 1px solid var(--border-light); text-align: center; margin-top: 40px;">
+        <div class="container">
+            <p style="font-size: 0.9rem; margin:0;">© <span id="year"></span> Módulo MYD. Tecnología con criterio.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
